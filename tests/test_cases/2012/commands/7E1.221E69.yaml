@@ -1,0 +1,8 @@
+command_id: 7E1.221E69
+test_cases:
+- expected_values:
+    XK_ATF_T: 7
+  response: 7E904621E692F
+- expected_values:
+    XK_ATF_T: 86
+  response: 7E904621E697E

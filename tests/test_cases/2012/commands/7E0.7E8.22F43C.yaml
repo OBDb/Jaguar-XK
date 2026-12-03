@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    XK_CAT_TEMP_B1: 0
+  response: 7E80562F43C0190
+- expected_values:
+    XK_CAT_TEMP_B1: 446.3
+  response: 7E80562F43C12FF
+- expected_values:
+    XK_CAT_TEMP_B1: 523.5
+  response: 7E80562F43C1603
+- expected_values:
+    XK_CAT_TEMP_B1: 948.5
+  response: 7E80562F43C269D

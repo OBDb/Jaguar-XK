@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F423
+test_cases:
+- expected_values:
+    XK_FUEL_RAIL_GAUGE_P: 660
+  response: 7E80562F4230042
+- expected_values:
+    XK_FUEL_RAIL_GAUGE_P: 5100
+  response: 7E80562F42301FE
+- expected_values:
+    XK_FUEL_RAIL_GAUGE_P: 5120
+  response: 7E80562F4230200
+- expected_values:
+    XK_FUEL_RAIL_GAUGE_P: 12930
+  response: 7E80562F423050D

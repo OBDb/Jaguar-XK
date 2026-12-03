@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    XK_DIST_SINCE_CLR: 12
+  response: 7E80562F431000C
+- expected_values:
+    XK_DIST_SINCE_CLR: 5375
+  response: 7E80562F43114FF
+- expected_values:
+    XK_DIST_SINCE_CLR: 5380
+  response: 7E80562F4311504

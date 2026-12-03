@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F415
+test_cases:
+- expected_values:
+    XK_O2_S2_VOLTAGE: 0
+  response: 7E80562F4150080
+- expected_values:
+    XK_O2_S2_VOLTAGE: 0.105
+  response: 7E80562F415157E
+- expected_values:
+    XK_O2_S2_VOLTAGE: 0.63
+  response: 7E80562F4157E82
+- expected_values:
+    XK_O2_S2_VOLTAGE: 0.95
+  response: 7E80562F415BE81

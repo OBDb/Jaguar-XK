@@ -1,0 +1,10 @@
+command_id: 7E0.0119
+test_cases:
+- expected_values:
+    O2S22: 0.2
+    SHRTFT22: 0
+  response: '7E80441192880'
+- expected_values:
+    O2S22: 0.24
+    SHRTFT22: 0
+  response: '7E80441193080'

@@ -1,0 +1,22 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    XK_O2_CURRENT: -0.60938
+    XK_O2_LAMBDA: 0.79095
+  response: 7E80762F434653E7F64
+- expected_values:
+    XK_O2_CURRENT: -0.33984
+    XK_O2_LAMBDA: 0.86713
+  response: 7E80762F4346EFE7FA9
+- expected_values:
+    XK_O2_CURRENT: -0.00391
+    XK_O2_LAMBDA: 0.99719
+  response: 7E80762F4347FA47FFF
+- expected_values:
+    XK_O2_CURRENT: 0
+    XK_O2_LAMBDA: 1
+  response: 7E80762F43480008000
+- expected_values:
+    XK_O2_CURRENT: 0.78125
+    XK_O2_LAMBDA: 1.59799
+  response: 7E80762F434CC8B80C8

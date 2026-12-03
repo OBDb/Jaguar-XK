@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F44C
+test_cases:
+- expected_values:
+    XK_THROTTLE_CMD: 10.58824
+  response: 7E80462F44C1B
+- expected_values:
+    XK_THROTTLE_CMD: 100
+  response: 7E80462F44CFF

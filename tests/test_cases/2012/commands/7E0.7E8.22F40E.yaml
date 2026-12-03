@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F40E
+test_cases:
+- expected_values:
+    XK_SPARK_ADV: -13
+  response: 7E80462F40E66
+- expected_values:
+    XK_SPARK_ADV: 55
+  response: 7E80462F40EEE

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203E6
+test_cases:
+- expected_values:
+    XK_MEASURED_OIL_LEVEL: 90
+  response: 7E8046203E65A
+- expected_values:
+    XK_MEASURED_OIL_LEVEL: 126
+  response: 7E8046203E67E

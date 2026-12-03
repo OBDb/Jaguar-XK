@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    XK_COOLANT_TEMP: 5
+  response: 7E80462F4052D
+- expected_values:
+    XK_COOLANT_TEMP: 96
+  response: 7E80462F40588

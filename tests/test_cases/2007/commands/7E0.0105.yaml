@@ -1,0 +1,13 @@
+command_id: 7E0.0105
+test_cases:
+- expected_values:
+    ECT: 67
+  response: |-
+    0105
+    7E80341056B
+- expected_values:
+    ECT: 56
+  response: '7E803410560'
+- expected_values:
+    ECT: 103
+  response: 7E80341058F

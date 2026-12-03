@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F408
+test_cases:
+- expected_values:
+    XK_SHRTFT2: -17.96875
+  response: 7E80462F40869
+- expected_values:
+    XK_SHRTFT2: 14.84375
+  response: 7E80462F40893
