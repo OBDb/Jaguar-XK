@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F444
+test_cases:
+- expected_values:
+    XK_EQ_RATIO: 0.82004
+  response: 7E80562F44468F7
+- expected_values:
+    XK_EQ_RATIO: 0.98434
+  response: 7E80562F4447DFF
+- expected_values:
+    XK_EQ_RATIO: 0.98438
+  response: 7E80562F4447E00
+- expected_values:
+    XK_EQ_RATIO: 1.04385
+  response: 7E80562F444859D

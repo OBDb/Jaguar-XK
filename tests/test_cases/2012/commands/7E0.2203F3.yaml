@@ -1,0 +1,8 @@
+command_id: 7E0.2203F3
+test_cases:
+- expected_values:
+    XK_SUMP_OIL_T: 5
+  response: 7E8046203F32D
+- expected_values:
+    XK_SUMP_OIL_T: 98
+  response: 7E8046203F38A

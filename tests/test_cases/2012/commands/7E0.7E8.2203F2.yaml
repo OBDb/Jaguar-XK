@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203F2
+test_cases:
+- expected_values:
+    XK_ENGINE_OIL_VOLUME_GAL: 1.00385
+  response: 7E8046203F226
+- expected_values:
+    XK_ENGINE_OIL_VOLUME_GAL: 2.08696
+  response: 7E8046203F24F

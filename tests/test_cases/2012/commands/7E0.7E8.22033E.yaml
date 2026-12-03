@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22033E
+test_cases:
+- expected_values:
+    XK_BOOST_ABS_P_RAW: 19.17296
+  response: 7E80562033E09D1
+- expected_values:
+    XK_BOOST_ABS_P_RAW: 46.88334
+  response: 7E80562033E1801
+- expected_values:
+    XK_BOOST_ABS_P_RAW: 70.28305
+  response: 7E80562033E23FC
+- expected_values:
+    XK_BOOST_ABS_P_RAW: 99.83978
+  response: 7E80562033E331E

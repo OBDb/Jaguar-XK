@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F409
+test_cases:
+- expected_values:
+    XK_LONGFT2: -0.78125
+  response: 7E80462F4097F
+- expected_values:
+    XK_LONGFT2: 0
+  response: 7E80462F40980
+- expected_values:
+    XK_LONGFT2: 0.78125
+  response: 7E80462F40981
+- expected_values:
+    XK_LONGFT2: 1.5625
+  response: 7E80462F40982
+- expected_values:
+    XK_LONGFT2: 2.34375
+  response: 7E80462F40983
+- expected_values:
+    XK_LONGFT2: 3.125
+  response: 7E80462F40984

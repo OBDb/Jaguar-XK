@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221310
+test_cases:
+- expected_values:
+    XK_EOT_ESTIMATED: 4.73
+  response: '7E8056213101179'
+- expected_values:
+    XK_EOT_ESTIMATED: 93.11
+  response: 7E80562131033FF
+- expected_values:
+    XK_EOT_ESTIMATED: 93.15
+  response: '7E8056213103403'

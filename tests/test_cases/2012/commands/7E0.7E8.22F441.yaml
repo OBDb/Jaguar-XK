@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F441
+test_cases:
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 319717
+  response: 7E80762F4410004E0E5
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2613537
+  response: 7E80762F4410027E121
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2613669
+  response: 7E80762F4410027E1A5
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2614560
+  response: 7E80762F4410027E520
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2614561
+  response: 7E80762F4410027E521
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2614688
+  response: 7E80762F4410027E5A0
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2614689
+  response: 7E80762F4410027E5A1
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2614693
+  response: 7E80762F4410027E5A5
+- expected_values:
+    XK_MONITOR_THIS_CYCLE: 2614757
+  response: 7E80762F4410027E5E5

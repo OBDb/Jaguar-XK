@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220520
+test_cases:
+- expected_values:
+    XK_INTERCOOLER_OUTLET_T_B1: 4
+  response: 7E8046205202C
+- expected_values:
+    XK_INTERCOOLER_OUTLET_T_B1: 29
+  response: '7E80462052045'

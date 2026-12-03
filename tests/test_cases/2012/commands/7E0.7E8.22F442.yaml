@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    XK_BAT_V_V2: 10.898
+  response: 7E80562F4422A92
+- expected_values:
+    XK_BAT_V_V2: 11.523
+  response: 7E80562F4422D03
+- expected_values:
+    XK_BAT_V_V2: 12.285
+  response: 7E80562F4422FFD
+- expected_values:
+    XK_BAT_V_V2: 14.121
+  response: 7E80562F4423729

@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.22DD01
+test_cases:
+- expected_values:
+    XK_ODO_V2: 125630
+  response: |-
+    22DD01
+    7E80662DD0101EABE
