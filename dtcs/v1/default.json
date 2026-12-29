@@ -1,0 +1,7 @@
+{
+  "codes": [
+    {"code": "P0106", "name": "Barometric pressure sensor reading unexpected", "group": "airIntakeSensor", "filter": {"from": 2003, "to": 2003}},
+    {"code": "P0107", "name": "Barometric pressure sensor signal too low", "group": "airIntakeSensor", "filter": {"from": 2003, "to": 2003}},
+    {"code": "P0108", "name": "Barometric pressure sensor signal too high", "group": "airIntakeSensor", "filter": {"from": 2003, "to": 2003}}
+  ]
+}
